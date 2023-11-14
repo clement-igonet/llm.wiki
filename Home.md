@@ -150,7 +150,7 @@ Make it run with: `docker compose up -d continue`
 
 # Conclusion
 
-This expose only the first try.
+This exposes only the first try.
 
 We know clearly that the chat you'll get won't be powerful, but at least we have a full integration chain.
 
