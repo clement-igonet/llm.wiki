@@ -7,7 +7,7 @@
     + [Setup your Continue plugin to connect to you llama.cpp service](#setup-your-continue-plugin-to-connect-to-you-llamacpp-service)
 - [Conclusion](#conclusion)
 
-This page exposes steps to make run a coding assistane on your VSCode/VSCodium.
+This page exposes steps to make run a coding assistant on your VSCode/VSCodium.
 
 # First try
 
